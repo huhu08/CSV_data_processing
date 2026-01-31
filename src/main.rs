@@ -23,6 +23,7 @@ fn main() {
         eprintln!("debug: {:?} -> {:?}",
     record, fields);
     }
+    //parsing array fields
     let name=fields[0];
     if let Ok(length)=fields[1].parse::<f32>(){
         println!("{},{}cm",name,length);
